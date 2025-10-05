@@ -1,0 +1,5 @@
+Version 1.1.5 Release Notes:
++ Added a delete all button to the trash section
+/ Redid settings dialog UI wise
+/ Bugfixes
+/ Performance Improvements
